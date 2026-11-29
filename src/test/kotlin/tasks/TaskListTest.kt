@@ -41,6 +41,13 @@ class TaskListTest {
     }
 
     @Test
+    fun `rename updates the stored task`() {
+        taskList.rename(4, "Новое название")
+
+        verify(storage).update(Task(id = 4, title = "Новое название"))
+    }
+
+    @Test
     fun `remove deletes the task by id`() {
         taskList.remove(4)
 

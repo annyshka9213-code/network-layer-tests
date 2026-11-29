@@ -9,7 +9,7 @@ import org.junit.jupiter.api.Test
 @Feature("SQLite")
 class SqliteTaskStorageTest {
     @Test
-    fun `saves lists and deletes tasks in sqlite`() {
+    fun `saves lists updates and deletes tasks in sqlite`() {
         val storage = SqliteTaskStorage.inMemory()
 
         val first = storage.insert(Task(title = "Проверить API"))
@@ -17,7 +17,11 @@ class SqliteTaskStorageTest {
 
         assertEquals(listOf(first, second), storage.findAll())
 
+        val renamed = second.copy(title = "Отчёт готов")
+        storage.update(renamed)
+        assertEquals(listOf(first, renamed), storage.findAll())
+
         storage.delete(first.id!!)
-        assertEquals(listOf(second), storage.findAll())
+        assertEquals(listOf(renamed), storage.findAll())
     }
 }
