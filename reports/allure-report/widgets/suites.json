@@ -1,0 +1,1 @@
+{"total":2,"items":[{"uid":"72b3fdcbf584735ee67dc026693048d7","name":"tasks.TaskListTest","statistic":{"failed":0,"broken":0,"skipped":0,"passed":3,"unknown":0,"total":3}},{"uid":"2efee8fde395392e7190ba6c75dc680c","name":"tasks.SqliteTaskStorageTest","statistic":{"failed":0,"broken":0,"skipped":0,"passed":1,"unknown":0,"total":1}}]}

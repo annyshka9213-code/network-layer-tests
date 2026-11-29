@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","253","saves lists and deletes tasks in sqlite()","","Sun Nov 29 14:18:54 MSK 2026","passed","Sun Nov 29 14:18:55 MSK 2026","","tasks.SqliteTaskStorageTest","tasks.SqliteTaskStorageTest","saves lists and deletes tasks in sqlite"
+"","127","add passes the task to storage()","","Sun Nov 29 14:18:55 MSK 2026","passed","Sun Nov 29 14:18:55 MSK 2026","","tasks.TaskListTest","tasks.TaskListTest","add passes the task to storage"
+"","1","remove deletes the task by id()","","Sun Nov 29 14:18:55 MSK 2026","passed","Sun Nov 29 14:18:55 MSK 2026","","tasks.TaskListTest","tasks.TaskListTest","remove deletes the task by id"
+"","3","titles come from stored tasks()","","Sun Nov 29 14:18:55 MSK 2026","passed","Sun Nov 29 14:18:55 MSK 2026","","tasks.TaskListTest","tasks.TaskListTest","titles come from stored tasks"
