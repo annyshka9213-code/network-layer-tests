@@ -33,15 +33,28 @@ class TaskApi(
         }
     }
 
+    fun update(id: Long, title: String): Task {
+        val payload = json.encodeToString(Task(title = title))
+        val request = Request.Builder()
+            .url(taskUrl(id))
+            .put(payload.toRequestBody(jsonType))
+            .build()
+        return execute(request) { body ->
+            json.decodeFromString(body)
+        }
+    }
+
     fun delete(id: Long) {
         val request = Request.Builder()
-            .url(tasksUrl().newBuilder().addPathSegment(id.toString()).build())
+            .url(taskUrl(id))
             .delete()
             .build()
         execute(request) { }
     }
 
     private fun tasksUrl(): HttpUrl = baseUrl.newBuilder().addPathSegment("tasks").build()
+
+    private fun taskUrl(id: Long): HttpUrl = tasksUrl().newBuilder().addPathSegment(id.toString()).build()
 
     private fun <T> execute(request: Request, parse: (String) -> T): T {
         client.newCall(request).execute().use { response ->
