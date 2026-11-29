@@ -43,6 +43,14 @@ class SqliteTaskStorage(private val connection: Connection) : TaskStorage {
         }
     }
 
+    override fun update(task: Task) {
+        connection.prepareStatement("UPDATE tasks SET title = ? WHERE id = ?").use { statement ->
+            statement.setString(1, task.title)
+            statement.setLong(2, task.id!!)
+            statement.executeUpdate()
+        }
+    }
+
     override fun delete(id: Long) {
         connection.prepareStatement("DELETE FROM tasks WHERE id = ?").use { statement ->
             statement.setLong(1, id)
