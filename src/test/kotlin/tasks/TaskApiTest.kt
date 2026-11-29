@@ -62,6 +62,24 @@ class TaskApiTest {
     }
 
     @Test
+    fun `update puts a new title`() {
+        server.enqueue(
+            MockResponse()
+                .setResponseCode(200)
+                .setHeader("Content-Type", "application/json")
+                .setBody("""{"id":3,"title":"Новое название"}"""),
+        )
+
+        val updated = api.update(3, "Новое название")
+
+        assertEquals(Task(id = 3, title = "Новое название"), updated)
+        val recorded = server.takeRequest()
+        assertEquals("PUT", recorded.method)
+        assertEquals("/tasks/3", recorded.path)
+        assertEquals("""{"title":"Новое название"}""", recorded.body.readUtf8())
+    }
+
+    @Test
     fun `delete sends delete for the task id`() {
         server.enqueue(MockResponse().setResponseCode(204))
 

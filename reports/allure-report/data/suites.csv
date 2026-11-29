@@ -1,4 +1,5 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","111","create posts a task()","","Sun Nov 29 14:19:05 MSK 2026","passed","Sun Nov 29 14:19:05 MSK 2026","","tasks.TaskApiTest","tasks.TaskApiTest","create posts a task"
-"","5","get returns tasks from the server()","","Sun Nov 29 14:19:05 MSK 2026","passed","Sun Nov 29 14:19:05 MSK 2026","","tasks.TaskApiTest","tasks.TaskApiTest","get returns tasks from the server"
-"","4","delete sends delete for the task id()","","Sun Nov 29 14:19:05 MSK 2026","passed","Sun Nov 29 14:19:05 MSK 2026","","tasks.TaskApiTest","tasks.TaskApiTest","delete sends delete for the task id"
+"","5","delete sends delete for the task id()","","Sun Nov 29 14:27:50 MSK 2026","passed","Sun Nov 29 14:27:50 MSK 2026","","tasks.TaskApiTest","tasks.TaskApiTest","delete sends delete for the task id"
+"","5","update puts a new title()","","Sun Nov 29 14:27:50 MSK 2026","passed","Sun Nov 29 14:27:50 MSK 2026","","tasks.TaskApiTest","tasks.TaskApiTest","update puts a new title"
+"","119","create posts a task()","","Sun Nov 29 14:27:50 MSK 2026","passed","Sun Nov 29 14:27:50 MSK 2026","","tasks.TaskApiTest","tasks.TaskApiTest","create posts a task"
+"","6","get returns tasks from the server()","","Sun Nov 29 14:27:50 MSK 2026","passed","Sun Nov 29 14:27:50 MSK 2026","","tasks.TaskApiTest","tasks.TaskApiTest","get returns tasks from the server"
